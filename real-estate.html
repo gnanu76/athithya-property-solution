@@ -14,6 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/jpeg" href="assets/logo/logo.jpeg">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/carousel.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -78,7 +79,7 @@
 </header>
 <main id="main">
 
-<section class="page-banner">
+<section class="page-banner has-image banner-real-estate">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a> / Real Estate Services</div>
     <h1>Real Estate Services</h1>
@@ -90,8 +91,9 @@
 <section class="service-band " aria-labelledby="svc-REAL ESTATE-01">
   <div class="container">
     <article class="service-row">
-      <div class="service-media"><!-- IMAGE SLOT: REAL ESTATE service 01 — New Layouts & Plot Sales (4:3, large photo) -->
-<div class="image-placeholder service-row-placeholder" role="presentation"></div></div>
+      <div class="service-media">
+        <img class="image-placeholder service-row-placeholder" src="assets/images/service-layouts-plots.jpg" alt="Plotted residential layout with tarred roads" style="object-fit:cover;border:0;" loading="lazy">
+      </div>
       <div class="service-copy">
         <span class="service-label">SERVICE 01</span>
         <h2 id="svc-REAL ESTATE-01">New Layouts & Plot Sales</h2>
@@ -111,7 +113,7 @@
   <div class="container">
     <article class="service-row reverse">
       <div class="service-media"><!-- IMAGE SLOT: REAL ESTATE service 02 — Land Buying & Selling (4:3, large photo) -->
-<div class="image-placeholder service-row-placeholder" role="presentation"></div></div>
+<img class="image-placeholder service-row-placeholder" src="assets/images/service-land.jpg" alt="Open plot of land for sale" style="object-fit:cover;border:0;" loading="lazy"></div>
       <div class="service-copy">
         <span class="service-label">SERVICE 02</span>
         <h2 id="svc-REAL ESTATE-02">Land Buying & Selling</h2>
@@ -131,7 +133,7 @@
   <div class="container">
     <article class="service-row">
       <div class="service-media"><!-- IMAGE SLOT: REAL ESTATE service 03 — House Buying & Selling (4:3, large photo) -->
-<div class="image-placeholder service-row-placeholder" role="presentation"></div></div>
+<img class="image-placeholder service-row-placeholder" src="assets/images/service-house.jpg" alt="Independent house for sale in Chennai" style="object-fit:cover;border:0;" loading="lazy"></div>
       <div class="service-copy">
         <span class="service-label">SERVICE 03</span>
         <h2 id="svc-REAL ESTATE-03">House Buying & Selling</h2>
@@ -151,7 +153,7 @@
   <div class="container">
     <article class="service-row reverse">
       <div class="service-media"><!-- IMAGE SLOT: REAL ESTATE service 04 — Property Investment & Consultation (4:3, large photo) -->
-<div class="image-placeholder service-row-placeholder" role="presentation"></div></div>
+<img class="image-placeholder service-row-placeholder" src="assets/images/service-consultation.jpg" alt="Property consultation desk with plot plan and documents" style="object-fit:cover;border:0;" loading="lazy"></div>
       <div class="service-copy">
         <span class="service-label">SERVICE 04</span>
         <h2 id="svc-REAL ESTATE-04">Property Investment & Consultation</h2>
@@ -168,7 +170,49 @@
   </div>
 </section>
 
-<section class="section" aria-labelledby="approval-title">
+<section class="section " id="properties-for-sale" aria-labelledby="sale-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Available Now</span>
+      <h2 id="sale-title">Properties for Sale</h2>
+      <span class="gold-line"></span>
+      <p class="lead">A villa currently available through Athithya Property Solutions. Contact us for details and to arrange a viewing.</p>
+    </div>
+    <article class="card sale-card">
+      <!-- PROPERTY FOR SALE: villa — photo slider (FOR SALE badge sits on the image) -->
+      <div class="carousel" data-carousel aria-label="Villa for sale photo gallery">
+        <span class="badge badge-sale">FOR SALE</span>
+        <div class="carousel-viewport">
+          <ul class="carousel-track">
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale1-enhanced.jpg" alt="Villa for sale in Chennai - photo 1"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale2-enhanced.jpg" alt="Villa for sale in Chennai - photo 2" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale3-enhanced.jpg" alt="Villa for sale in Chennai - photo 3" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale4-enhanced.jpg" alt="Villa for sale in Chennai - photo 4" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale5-enhanced.jpg" alt="Villa for sale in Chennai - photo 5" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale6-enhanced.jpg" alt="Villa for sale in Chennai - photo 6" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale7-enhanced.jpg" alt="Villa for sale in Chennai - photo 7" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale8-enhanced.jpg" alt="Villa for sale in Chennai - photo 8" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale9-enhanced.jpg" alt="Villa for sale in Chennai - photo 9" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale10-enhanced.jpg" alt="Villa for sale in Chennai - photo 10" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale11-enhanced.jpg" alt="Villa for sale in Chennai - photo 11" loading="lazy"></li>
+          <li class="carousel-slide"><img src="assets/projects%20sale/sale12-enhanced.jpg" alt="Villa for sale in Chennai - photo 12" loading="lazy"></li>
+          </ul>
+        </div>
+      </div>
+      <div class="sale-body">
+        <h3>Bungalow</h3>
+        <span class="gold-line"></span>
+        <dl class="meta"><dt>Neelankarai</dt><dd></dd><dt>Residential Building</dt><dd></dd><dt>2.5CR Negotiable</dt><dd></dd></dl>
+        <p>[Villa description to be supplied by the company. Add verified details only: size, bedrooms, amenities, approvals.]</p>
+        <div class="card-actions"><a class="btn btn-gold" href="contact.html?type=Real%20Estate#enquiry">Enquire Now</a></div>
+        
+      </div>
+    </article>
+  </div>
+</section>
+
+
+<section class="section section-rule" aria-labelledby="approval-title">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Buyer Guidance</span>
@@ -300,6 +344,7 @@
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.38 4 15.01c0 2.12.55 4.19 1.6 6.01L4 29l8.2-1.56a12.03 12.03 0 0 0 3.84.62C22.68 28.06 28 22.68 28 16.04 28 9.4 22.68 3 16.04 3Zm0 22.03c-1.2 0-2.38-.2-3.5-.6l-.5-.18-4.87.93.95-4.74-.2-.52a9.93 9.93 0 0 1-1.54-5.3c0-5.5 4.5-9.97 10.06-9.97 5.55 0 10.06 4.47 10.06 9.97 0 5.5-4.5 10.41-10.46 10.41Zm5.5-7.43c-.3-.15-1.8-.88-2.07-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.18.2-.35.22-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.64-.93-2.25-.25-.58-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.23 5.13 4.53.72.3 1.28.5 1.72.64.72.23 1.37.2 1.88.12.58-.08 1.8-.73 2.05-1.44.25-.7.25-1.3.18-1.44-.08-.13-.28-.2-.58-.35Z"/></svg>
 </a>
 <script src="js/script.js"></script>
+<script src="js/carousel.js" defer></script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

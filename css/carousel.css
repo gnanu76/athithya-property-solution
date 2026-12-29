@@ -1,0 +1,96 @@
+/* ==========================================================
+   Athithya — image carousel, For Sale / Completed / Ongoing cards
+   Loaded after css/style.css. Uses the same colour variables.
+   ========================================================== */
+
+/* ---------- Carousel ---------- */
+.carousel{position:relative;width:100%;border-radius:var(--radius) var(--radius) 0 0;background:var(--white)}
+.carousel:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.carousel-viewport{position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:var(--radius) var(--radius) 0 0;touch-action:pan-y}
+.carousel-track{display:flex;height:100%;margin:0;padding:0;list-style:none;transition:transform .45s ease;will-change:transform}
+.carousel-slide{flex:0 0 100%;min-width:0;height:100%;background:var(--white);position:relative}
+/* Real photographs: always fill the frame, never stretch */
+.carousel-slide img{display:block;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none}
+/* Empty image slot (stays until a photo replaces it) */
+.carousel-empty{display:block;margin:10px;height:calc(100% - 20px);border:1.5px dashed rgba(169,104,10,.5);border-radius:10px;background:var(--white)}
+
+/* Badges: top-left of the image */
+.badge{position:absolute;top:16px;left:16px;z-index:3;display:inline-block;padding:7px 16px;border-radius:6px;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;line-height:1.2;box-shadow:0 4px 14px rgba(0,0,0,.18);pointer-events:none}
+.badge-sale{background:var(--green);color:var(--gold);border:1.5px solid var(--gold)}
+.badge-completed{background:var(--green);color:var(--gold-light);border:1.5px solid var(--gold)}
+.badge-ongoing{background:var(--gold);color:var(--green);border:1.5px solid var(--gold-warm)}
+
+/* Arrows (added by JS) */
+.carousel-btn{position:absolute;top:50%;z-index:3;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(213,164,61,.85);background:rgba(1,50,23,.55);color:var(--white);cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;transition:background .2s,transform .2s;-webkit-tap-highlight-color:transparent}
+.carousel-btn:hover{background:rgba(1,50,23,.85)}
+.carousel-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.carousel-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.carousel-prev{left:12px}
+.carousel-next{right:12px}
+
+/* Pagination dots (added by JS) */
+.carousel-dots{position:absolute;left:50%;bottom:14px;z-index:3;transform:translateX(-50%);display:flex;gap:4px;padding:3px 8px;border-radius:999px;background:rgba(1,50,23,.6)}
+.carousel-dot{width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+.carousel-dot::before{content:"";width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.7);transition:background .2s,transform .2s}
+.carousel-dot[aria-current="true"]::before{background:var(--gold);transform:scale(1.25)}
+.carousel-dot:focus-visible{outline:2px solid var(--gold);border-radius:50%}
+
+@media (prefers-reduced-motion:reduce){.carousel-track{transition:none}}
+
+/* ---------- Project / property cards (equal image height, aligned text) ---------- */
+.project-grid.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.project-grid.three .project-card .body{padding:24px 24px 26px}
+.project-grid.three .project-card h3{font-size:1.4rem}
+.project-card .body .card-actions{margin-top:auto}
+.project-card .body p{flex:1 1 auto}
+.project-card .editable-note{margin-top:16px}
+.project-card:hover .carousel{border-radius:var(--radius) var(--radius) 0 0}
+
+/* ---------- Properties for Sale: featured horizontal card ---------- */
+.sale-card{display:grid;grid-template-columns:1.15fr 1fr;overflow:hidden;align-items:stretch}
+.sale-card .carousel{border-radius:var(--radius) 0 0 var(--radius);height:100%}
+.sale-card .carousel-viewport{aspect-ratio:auto;height:100%;min-height:420px;border-radius:var(--radius) 0 0 var(--radius)}
+.sale-body{padding:44px 44px 40px;display:flex;flex-direction:column;justify-content:center}
+.sale-body h3{font-size:clamp(1.6rem,2.4vw,2.1rem)}
+.sale-body .gold-line{margin:12px 0 18px}
+.sale-body .meta{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0 0 18px;font-size:.96rem;color:var(--muted)}
+.sale-body .meta dt{font-weight:700;color:var(--green);margin:0}
+.sale-body .meta dd{margin:0}
+.sale-body p{color:var(--muted)}
+.sale-body .card-actions{margin-top:10px}
+
+/* Hairline between two adjacent white sections */
+.section-rule{border-top:1px solid var(--line)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1100px){
+  .project-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:960px){
+  .sale-card{grid-template-columns:1fr}
+  .sale-card .carousel{border-radius:var(--radius) var(--radius) 0 0;height:auto}
+  .sale-card .carousel-viewport{aspect-ratio:16/10;height:auto;min-height:0;border-radius:var(--radius) var(--radius) 0 0}
+  .sale-body{padding:30px 28px 32px}
+}
+@media (max-width:700px){
+  .project-grid.three{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .badge{top:12px;left:12px;padding:6px 13px;font-size:.72rem}
+  .carousel-btn{width:38px;height:38px}
+  .carousel-prev{left:8px}
+  .carousel-next{right:8px}
+  .sale-body{padding:24px 22px 28px}
+}
+
+/* Many photos (e.g. 12): keep the dots inside the card on small screens */
+@media (max-width:640px){
+  .carousel-dots{gap:2px;padding:3px 6px;max-width:calc(100% - 20px)}
+  .carousel-dot{width:18px}
+}
+
+/* For Sale card (desktop): photo height never depends on the photo's own shape */
+@media (min-width:961px){
+  .sale-card .carousel{min-height:460px}
+  .sale-card .carousel-viewport{position:absolute;top:0;right:0;bottom:0;left:0;height:auto;min-height:0}
+}

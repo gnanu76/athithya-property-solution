@@ -14,6 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/jpeg" href="assets/logo/logo.jpeg">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/carousel.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -78,7 +79,7 @@
 </header>
 <main id="main">
 
-<section class="page-banner">
+<section class="page-banner has-image banner-completed">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a> / Completed Projects</div>
     <h1>Completed Projects</h1>
@@ -90,69 +91,61 @@
 <section class="section" aria-labelledby="cp-title">
   <div class="container">
     <div class="notice-box"><h2 id="cp-title">Portfolio coming soon</h2><p style="margin:0">Completed projects will be listed here once the company confirms the details. Contact us to discuss your requirement.</p></div>
-    <div class="project-grid">
+    <div class="project-grid three">
       <article class="card project-card">
-      <!-- IMAGE SLOT: completed project 1 — main photo (16:9) -->
-<div class="image-placeholder project-image-placeholder" role="presentation"></div>
-      <div class="gallery-strip"><!-- IMAGE SLOTS: optional gallery photos for completed project 1 (4:3) --><!-- IMAGE SLOT: completed project 1 gallery 1 -->
-<div class="image-placeholder " role="presentation"></div><!-- IMAGE SLOT: completed project 1 gallery 2 -->
-<div class="image-placeholder " role="presentation"></div><!-- IMAGE SLOT: completed project 1 gallery 3 -->
-<div class="image-placeholder " role="presentation"></div></div>
+      <!-- COMPLETED BUILDING 1 — independent photo slider -->
+     <!-- Completed Building 1 - Static Image -->
+<div class="completed-project-image">
+  <img
+    src="assets/completed projects/project1.png"
+    alt="Completed Building 1"
+  >
+  <span class="badge badge-completed">COMPLETED</span>
+</div>
       <div class="body">
-        <span class="status-tag done">Completed</span>
-        <h3>[Project Name]</h3>
-        <dl class="meta"><dt>Location</dt><dd>[Location]</dd><dt>Type</dt><dd>[Project Type]</dd></dl>
-        <p>[Brief project description to be supplied by the company.]</p>
-        <div><a class="btn btn-outline btn-sm" href="contact.html?type=Other#enquiry">Enquire About This Project</a></div>
-        <span class="editable-note">Editable sample record — replace with confirmed completed project details, or delete this card.</span>
+        <h3>Villa</h3>
+        <dl class="meta"><dt>OMR,Chennai</dt><dd></dd><dt>Residential building</dt><dd></dd></dl>
+        <p>Modern residential building featuring contemporary architecture and quality construction.</p>
+        <div class="card-actions"><a class="btn btn-outline btn-sm" href="contact.html?type=Other#enquiry">Enquire About This Building</a></div>
+        
       </div>
     </article>
       <article class="card project-card">
-      <!-- IMAGE SLOT: completed project 2 — main photo (16:9) -->
-<div class="image-placeholder project-image-placeholder" role="presentation"></div>
-      <div class="gallery-strip"><!-- IMAGE SLOTS: optional gallery photos for completed project 2 (4:3) --><!-- IMAGE SLOT: completed project 2 gallery 1 -->
-<div class="image-placeholder " role="presentation"></div><!-- IMAGE SLOT: completed project 2 gallery 2 -->
-<div class="image-placeholder " role="presentation"></div><!-- IMAGE SLOT: completed project 2 gallery 3 -->
-<div class="image-placeholder " role="presentation"></div></div>
-      <div class="body">
-        <span class="status-tag done">Completed</span>
-        <h3>[Project Name]</h3>
-        <dl class="meta"><dt>Location</dt><dd>[Location]</dd><dt>Type</dt><dd>[Project Type]</dd></dl>
-        <p>[Brief project description to be supplied by the company.]</p>
-        <div><a class="btn btn-outline btn-sm" href="contact.html?type=Other#enquiry">Enquire About This Project</a></div>
-        <span class="editable-note">Editable sample record — replace with confirmed completed project details, or delete this card.</span>
-      </div>
-    </article>
+
+  <!-- Single completed project image -->
+  <div class="completed-project-image">
+    <img
+      src="assets/completed projects/project2.png"
+      alt="Completed Building 2"
+    >
+    <span class="badge badge-completed">COMPLETED</span>
+  </div>
+
+  <!-- Project details -->
+  <div class="project-content">
+    <h3>Duplex Villa</h3>
+    <p><strong>Shollinganallur,Chennai</strong></p>
+    <p><strong>Residential Building</strong></p>
+    <p>Well-designed residential villa featuring quality construction and elegant architectural details.</p>
+    <a href="contact.html?type=Construction" class="btn btn-outline">
+      Enquire About This Building
+    </a>
+  </div>
+
+</article>
       <article class="card project-card">
-      <!-- IMAGE SLOT: completed project 3 — main photo (16:9) -->
-<div class="image-placeholder project-image-placeholder" role="presentation"></div>
-      <div class="gallery-strip"><!-- IMAGE SLOTS: optional gallery photos for completed project 3 (4:3) --><!-- IMAGE SLOT: completed project 3 gallery 1 -->
-<div class="image-placeholder " role="presentation"></div><!-- IMAGE SLOT: completed project 3 gallery 2 -->
-<div class="image-placeholder " role="presentation"></div><!-- IMAGE SLOT: completed project 3 gallery 3 -->
-<div class="image-placeholder " role="presentation"></div></div>
+      <!-- COMPLETED BUILDING 3 — independent photo slider -->
+     <div class="completed-project-image">
+  <img src="assets/completed projects/project3.png"
+       alt="Completed Building 3">
+  <span class="badge badge-completed">COMPLETED</span>
+</div>
       <div class="body">
-        <span class="status-tag done">Completed</span>
-        <h3>[Project Name]</h3>
-        <dl class="meta"><dt>Location</dt><dd>[Location]</dd><dt>Type</dt><dd>[Project Type]</dd></dl>
-        <p>[Brief project description to be supplied by the company.]</p>
-        <div><a class="btn btn-outline btn-sm" href="contact.html?type=Other#enquiry">Enquire About This Project</a></div>
-        <span class="editable-note">Editable sample record — replace with confirmed completed project details, or delete this card.</span>
-      </div>
-    </article>
-      <article class="card project-card">
-      <!-- IMAGE SLOT: completed project 4 — main photo (16:9) -->
-<div class="image-placeholder project-image-placeholder" role="presentation"></div>
-      <div class="gallery-strip"><!-- IMAGE SLOTS: optional gallery photos for completed project 4 (4:3) --><!-- IMAGE SLOT: completed project 4 gallery 1 -->
-<div class="image-placeholder " role="presentation"></div><!-- IMAGE SLOT: completed project 4 gallery 2 -->
-<div class="image-placeholder " role="presentation"></div><!-- IMAGE SLOT: completed project 4 gallery 3 -->
-<div class="image-placeholder " role="presentation"></div></div>
-      <div class="body">
-        <span class="status-tag done">Completed</span>
-        <h3>[Project Name]</h3>
-        <dl class="meta"><dt>Location</dt><dd>[Location]</dd><dt>Type</dt><dd>[Project Type]</dd></dl>
-        <p>[Brief project description to be supplied by the company.]</p>
-        <div><a class="btn btn-outline btn-sm" href="contact.html?type=Other#enquiry">Enquire About This Project</a></div>
-        <span class="editable-note">Editable sample record — replace with confirmed completed project details, or delete this card.</span>
+        <h3>Independent Villa</h3>
+        <dl class="meta"><dt>Adyar,Chennai</dt><dd></dd><dt>Residential building</dt><dd></dd></dl>
+        <p>Elegant independent villa with spacious interiors and premium architectural finishes.</p>
+        <div class="card-actions"><a class="btn btn-outline btn-sm" href="contact.html?type=Other#enquiry">Enquire About This Building</a></div>
+       
       </div>
     </article>
     </div>
@@ -261,6 +254,7 @@
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.38 4 15.01c0 2.12.55 4.19 1.6 6.01L4 29l8.2-1.56a12.03 12.03 0 0 0 3.84.62C22.68 28.06 28 22.68 28 16.04 28 9.4 22.68 3 16.04 3Zm0 22.03c-1.2 0-2.38-.2-3.5-.6l-.5-.18-4.87.93.95-4.74-.2-.52a9.93 9.93 0 0 1-1.54-5.3c0-5.5 4.5-9.97 10.06-9.97 5.55 0 10.06 4.47 10.06 9.97 0 5.5-4.5 10.41-10.46 10.41Zm5.5-7.43c-.3-.15-1.8-.88-2.07-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.18.2-.35.22-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.64-.93-2.25-.25-.58-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.23 5.13 4.53.72.3 1.28.5 1.72.64.72.23 1.37.2 1.88.12.58-.08 1.8-.73 2.05-1.44.25-.7.25-1.3.18-1.44-.08-.13-.28-.2-.58-.35Z"/></svg>
 </a>
 <script src="js/script.js"></script>
+<script src="js/carousel.js" defer></script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
