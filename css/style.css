@@ -190,6 +190,7 @@ section{position:relative}
 .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
 .svc-card{overflow:hidden;display:grid;grid-template-columns:44% 56%;align-items:stretch}
 .svc-card .image-placeholder{height:100%;aspect-ratio:auto;min-height:230px;border-radius:0;border-width:0 1.5px 0 0}
+.svc-card .image-placeholder{object-position:left top}
 .svc-card .body{padding:28px 28px 26px;display:flex;flex-direction:column;justify-content:center}
 .svc-card h4{font-size:1.25rem;margin-bottom:2px}
 .svc-card .mini-line{display:block;width:40px;height:3px;background:var(--gold);margin:10px 0 14px;border-radius:2px}
